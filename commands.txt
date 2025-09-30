@@ -1,4 +1,5 @@
-git clone https://github.com/v-s-v-i-s-h-w-a-s/my-calci.git
+git clone https://github.com/v-s-v-i-s-h-w-a-s/my-calci.git//clone your own repo
+git clone https://github.com/Neha20704/my-calculator.git
 
 Adding and Committing Changes in Git:
 git status
